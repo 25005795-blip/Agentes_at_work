@@ -1,4 +1,4 @@
 timestamp,ejecucion_id,archivo,fecha_bajada,n_faltantes,segundos_sistema,minutos_total,decision,comentario
-2026-11-29T21:50:51,7961baa67968,bajada_prueba_02.xlsx,2018-08-06,9,7.1,0.35,aprobado,
-2026-11-29T21:51:32,59f1b4c45a83,bajada_prueba_01.xlsx,2018-07-30,13,7.0,0.19,aprobado,
-2026-11-29T21:51:52,12871ef40ae1,bajada_prueba_03.xlsx,2018-08-13,8,3.8,0.13,aprobado,
+2026-11-30T22:36:07,467205d08f5f,bajada_prueba_01.xlsx,2018-07-30,13,7.8,1.72,aprobado,Apurar o revisar con proveedores de las primeras 3
+2026-11-30T22:37:03,26d5d35fd095,bajada_prueba_02.xlsx,2018-08-06,9,7.1,0.74,aprobado,Continuar
+2026-11-30T22:38:00,11480c9a014f,bajada_prueba_03.xlsx,2018-08-13,8,4.1,0.79,aprobado,Pasar a revisar con proveedor del material MAT-0039

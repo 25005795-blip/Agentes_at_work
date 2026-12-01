@@ -79,7 +79,7 @@ Regla de diseño: **las cifras salen solo de funciones Python** (tools). El LLM 
 | **F3 · Riesgo de retraso** | Modelo sobre Olist | `features.py`, `train.py` (XGBoost, validación temporal), `models/riesgo_vX.joblib`, SHAP; `estimar_riesgo()` | ✅ |
 | **F4 · Coordinador y gobernanza** | Grafo completo de 4 agentes con Claude vía OpenRouter | Clasificación aceptar / rechazar / escalar (Claude + reglas de respaldo), informe redactado solo con cifras de tools y verificación de cada número | ✅ |
 | **F5 · Interfaz** | Streamlit de punta a punta | Carga, progreso por agente, alertas, aprobar/rechazar, descarga Excel, bitácora visible, cronómetro carga → decisión (`reports/ejecuciones_sistema.csv`) | ✅ |
-| **F6 · Evaluación e impacto** | Evidencia de los 6 requerimientos | Batería de casos de prueba, ejecuciones con el sistema cronometradas, comparación automático vs. manual → `reports/evaluacion/` (`python faltantes/evaluacion.py`), extracto de bitácora | 🟡 evaluación automática lista; las 3 corridas del 29-nov fueron de prueba, faltan las cronometradas oficiales |
+| **F6 · Evaluación e impacto** | Evidencia de los 6 requerimientos | Batería de casos de prueba, ejecuciones con el sistema cronometradas, comparación automático vs. manual → `reports/evaluacion/` (`python faltantes/evaluacion.py`), extracto de bitácora | ✅ |
 | **F7 · Documento final** | Redacción | Documento con las 6 secciones y la tabla de evidencia | |
 | **F8 · Video y presentación** | Demo | Guion 20/20/40/20, ≤7.5 min, los 3 integrantes, enlace con permiso de visualización | |
 

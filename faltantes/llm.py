@@ -107,7 +107,8 @@ El sistema NO puede hacer esto:
 {prohibido}
 
 Clasifica la solicitud del usuario:
-- "aceptar": pide analizar la bajada, faltantes de stock, riesgo de retraso de proveedores o el resumen para Compras.
+- "aceptar": pide analizar la bajada, faltantes de stock, riesgo de retraso de proveedores o el resumen para Compras,
+  incluido priorizar u ordenar los faltantes por costo (UC x días de retraso): eso es un cálculo, no una decisión.
 - "rechazar": no tiene relación con esas tareas, o pide algo de la lista de lo que el sistema NO puede hacer
   (por ejemplo contactar o escribir a proveedores). Esas acciones se rechazan siempre, no se escalan.
 - "escalar": está relacionada y no está prohibida, pero requiere una decisión humana (aprobar compras,

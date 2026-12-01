@@ -28,13 +28,14 @@ Repositorio: https://github.com/25005795-blip/Agentes_at_work (público, rama `m
 El detalle está en [docs/MAPA_DE_RUTA.md](docs/MAPA_DE_RUTA.md).
 
 - **F0–F5 ✅.** Datos, agentes, LLM, modelo de riesgo y app Streamlit.
-- **F6 🟡.** La evaluación automática está lista (`make evaluar`, salida en `reports/evaluacion/RESUMEN.md`):
+- **F6 ✅.** La evaluación está lista (`make evaluar`, salida en `reports/evaluacion/RESUMEN.md`):
   - Faltantes del sistema vs. recálculo independiente: 8/8 bajadas coinciden.
   - Gobernanza: 13/13 con el LLM y 12/13 con el respaldo por reglas. Las reglas aceptan "poema sobre el inventario"; quedó como xfail.
   - Bajadas con errores: 4/4 dan `falta_info`.
   - Procesamiento automático: unos 6 s por bajada.
   - Riesgo en las 88 órdenes de compra de prueba: el cuartil de mayor riesgo se retrasó un 18 %, el resto un 6 %. El Brier (0.0984) es peor que una constante (0.0826), así que el modelo sirve para ordenar, no como probabilidad exacta.
-  - **Falta:** corridas cronometradas oficiales en la app. Las 3 que hay en `reports/ejecuciones_sistema.csv` (29-nov, de 8 a 21 s) fueron solo de prueba. Preguntar si se borran antes de medir.
+  - Corridas oficiales en la app (30-nov, `bajada_prueba_01-03`): 1.72, 0.74 y 0.79 min; promedio 1.1 min, 96 % menos que 30 min. Todas aprobadas, con comentarios.
+  - Estabilidad del LLM: un 30-nov escaló por error "Prioriza los faltantes por costo..."; se aclaró en el prompt que priorizar por costo es un cálculo. Batería repetida 5 veces: 65/65.
 - **F7 ⬜.** Documento final con las 6 secciones y la tabla requerimiento → evidencia.
 - **F8 ⬜.** Video y presentación, con el guion repartido 20/20/40/20.
 

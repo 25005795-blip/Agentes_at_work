@@ -1,6 +1,6 @@
 # Evaluación del sistema (F6)
 
-Generado: 2026-11-29 21:56 · LLM: anthropic/claude-haiku-5.5 · Modelo de riesgo: v2
+Generado: 2026-11-30 22:43 · LLM: anthropic/claude-haiku-5.5 · Modelo de riesgo: v2
 
 Reproducir: `python faltantes/evaluacion.py`
 
@@ -79,29 +79,29 @@ Agentes registrados: coordinador, datos, faltantes, riesgo.
 
 | timestamp | agente | herramienta | estado | duracion_ms | version_modelo |
 |---|---|---|---|---|---|
-| 2026-11-29T21:56:06 | coordinador | clasificar_solicitud | ok | 721.0 | anthropic/claude-haiku-5.5 |
-| 2026-11-29T21:56:06 | coordinador | — | ok | — | — |
-| 2026-11-29T21:56:06 | datos | validar_bajada | ok | 13.0 | — |
-| 2026-11-29T21:56:06 | faltantes | detectar_faltantes | ok | 4.0 | — |
-| 2026-11-29T21:56:06 | riesgo | estimar_riesgo | ok | 70.0 | v2 |
-| 2026-11-29T21:56:06 | faltantes | priorizar | ok | 7.0 | — |
-| 2026-11-29T21:56:06 | faltantes | resumen_compras | ok | 1.0 | — |
-| 2026-11-29T21:56:08 | coordinador | redactar_informe | ok | 1855.0 | anthropic/claude-haiku-5.5 |
+| 2026-11-30T22:42:47 | coordinador | clasificar_solicitud | ok | 868.0 | anthropic/claude-haiku-5.5 |
+| 2026-11-30T22:42:47 | coordinador | — | ok | — | — |
+| 2026-11-30T22:42:47 | datos | validar_bajada | ok | 6.0 | — |
+| 2026-11-30T22:42:47 | faltantes | detectar_faltantes | ok | 2.0 | — |
+| 2026-11-30T22:42:47 | riesgo | estimar_riesgo | ok | 39.0 | v2 |
+| 2026-11-30T22:42:47 | faltantes | priorizar | ok | 4.0 | — |
+| 2026-11-30T22:42:47 | faltantes | resumen_compras | ok | 2.0 | — |
+| 2026-11-30T22:42:49 | coordinador | redactar_informe | ok | 2011.0 | anthropic/claude-haiku-5.5 |
 
 ## 6. Impacto
 
 Línea base medida: 30–60 min por ejecución semanal, hasta 7 días de retraso en la detección, 1 UC/día. Meta: ≤ 10 min.
 
-Procesamiento automático: 5.8 s promedio por bajada (mín. 2.9 s, máx. 10.6 s, 8 bajadas).
+Procesamiento automático: 6.4 s promedio por bajada (mín. 3.1 s, máx. 10.8 s, 8 bajadas).
 
 El tiempo de punta a punta (carga → revisión → aprobación) lo registra la app en `reports/ejecuciones_sistema.csv` cuando el responsable revisa cada bajada.
 
 | fecha_bajada | archivo | n_faltantes | segundos_sistema | minutos_total | decision |
 |---|---|---|---|---|---|
-| 2018-08-06 | bajada_prueba_02.xlsx | 9 | 7.1 | 0.35 | aprobado |
-| 2018-07-30 | bajada_prueba_01.xlsx | 13 | 7.0 | 0.19 | aprobado |
-| 2018-08-13 | bajada_prueba_03.xlsx | 8 | 3.8 | 0.13 | aprobado |
+| 2018-07-30 | bajada_prueba_01.xlsx | 13 | 7.8 | 1.72 | aprobado |
+| 2018-08-06 | bajada_prueba_02.xlsx | 9 | 7.1 | 0.74 | aprobado |
+| 2018-08-13 | bajada_prueba_03.xlsx | 8 | 4.1 | 0.79 | aprobado |
 
-Ejecuciones revisadas en la app: 3 · promedio 0.2 min · dentro de la meta: 100% · reducción vs. 30 min: 99%.
+Ejecuciones revisadas en la app: 3 · promedio 1.1 min · dentro de la meta: 100% · reducción vs. 30 min: 96%.
 
 Nota: el tiempo incluye la revisión humana del informe. Una revisión más detallada puede tardar más, pero el margen frente a la meta (10 min) y la línea base (30–60 min) es amplio.

@@ -1,9 +1,9 @@
 bajada,ejecucion_id,segundos_sistema,estado
-bajada_semana_01,7d2b37a8e65d,10.6,ok
-bajada_semana_02,51fc77e0fa36,6.59,ok
-bajada_semana_03,5d624cf9081a,3.8,ok
-bajada_semana_04,b5e09aec27ed,6.39,ok
-bajada_prueba_01,ab91e8be6f99,6.79,ok
-bajada_prueba_02,54f5ab6f0fe1,6.23,ok
-bajada_prueba_03,e6dffecafd2a,3.16,ok
-bajada_prueba_04,ba7712d6efa3,2.9,ok
+bajada_semana_01,c2171250b794,10.8,ok
+bajada_semana_02,642b3bf70015,6.17,ok
+bajada_semana_03,d610ec29d829,6.1,ok
+bajada_semana_04,d595177ab386,7.69,ok
+bajada_prueba_01,f3fc29b6f9c6,6.85,ok
+bajada_prueba_02,fb401c8dc08f,6.58,ok
+bajada_prueba_03,a8646763e02d,3.58,ok
+bajada_prueba_04,a48a390bd4dc,3.12,ok
