@@ -10,8 +10,8 @@ from faltantes.config import UC_POR_DIA
 def detectar_faltantes(df: pd.DataFrame) -> pd.DataFrame:
     """Un material está en faltante si su posición (stock + OC abiertas) no cubre el punto de reorden.
 
-    TODO(D3): acordar con el dueño de la tarea la regla exacta que se usa hoy en Excel
-    (p. ej. stock_actual < demanda_semanal) y documentarla.
+    Regla confirmada por el dueño de la tarea: stock_actual + cantidad_en_oc < punto_reorden.
+    cantidad_faltante = punto_reorden - posición.
     """
     d = df.copy()
     d["posicion"] = d["stock_actual"] + d["cantidad_en_oc"].fillna(0)

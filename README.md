@@ -47,6 +47,8 @@ Genera `reports/evaluacion/RESUMEN.md` y sus CSV:
 
 ## Agentes
 
+Para ver cómo se construyó cada agente, sus prompts y las correcciones aplicadas, abre [notebooks/1.0-mo-construccion-agentes.ipynb](notebooks/1.0-mo-construccion-agentes.ipynb).
+
 | Agente | Hace | No hace | Código |
 |---|---|---|---|
 | Coordinador | Recibe la solicitud, revisa el alcance, delega, integra el informe y pide aprobación | Contactar proveedores, calcular cifras | `faltantes/agents/coordinador.py` |

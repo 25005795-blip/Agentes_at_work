@@ -1,7 +1,8 @@
 """Gobernanza mínima: qué puede y qué no puede hacer cada agente.
 
-Cada agente revisa la solicitud contra su alcance antes de actuar. Si está fuera de alcance,
-responde con el rechazo estándar (y el Coordinador puede redirigir al agente correcto).
+El Coordinador clasifica cada solicitud (LLM con estos alcances en el prompt, o reglas de respaldo).
+Si está fuera de alcance responde con el rechazo estándar. El resto de agentes solo ejecuta tools
+determinísticas: su alcance lo impone el código (cada nodo solo tiene acceso a sus tools).
 """
 
 from __future__ import annotations
@@ -61,17 +62,3 @@ def rechazo(agente: str) -> dict:
         "agente": agente,
         "mensaje": MENSAJE_RECHAZO.format(agente=agente, permitido="; ".join(a.permitido)),
     }
-
-
-def prompt_alcance(agente: str) -> str:
-    """Bloque de texto para el system prompt del agente."""
-    a = ALCANCES[agente]
-    return (
-        f"Eres el agente de {agente}.\n"
-        f"Puedes: {'; '.join(a.permitido)}.\n"
-        f"No puedes: {'; '.join(a.prohibido)}.\n"
-        "Si la solicitud está fuera de tu alcance, responde exactamente con estado 'rechazado'.\n"
-        "Nunca inventes cifras: usa solo las herramientas. Si falta información, dilo, "
-        "pídela al usuario o escala a una persona (estado 'falta_info' o 'escalado')."
-    )
-

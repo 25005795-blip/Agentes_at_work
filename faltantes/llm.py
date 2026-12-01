@@ -1,7 +1,7 @@
 """LLM (Claude vía OpenRouter) para orquestación y redacción. Nunca calcula cifras.
 
 OpenRouter expone una API compatible con OpenAI; se usa el SDK `openai` con base_url de OpenRouter.
-Requiere OPENROUTER_API_KEY en .env; el modelo se elige con LLM_MODEL (p. ej. anthropic/claude-opus-5.5).
+Requiere OPENROUTER_API_KEY en .env; el modelo se elige con LLM_MODEL (por defecto anthropic/claude-haiku-5.5).
 
 Dos usos:
 1. `clasificar_solicitud`: decide si una solicitud está dentro del alcance (aceptar / rechazar /

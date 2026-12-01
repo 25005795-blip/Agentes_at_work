@@ -36,6 +36,7 @@ El detalle está en [docs/MAPA_DE_RUTA.md](docs/MAPA_DE_RUTA.md).
   - Riesgo en las 88 órdenes de compra de prueba: el cuartil de mayor riesgo se retrasó un 18 %, el resto un 6 %. El Brier (0.0984) es peor que una constante (0.0826), así que el modelo sirve para ordenar, no como probabilidad exacta.
   - Corridas oficiales en la app (30-nov, `bajada_prueba_01-03`): 1.72, 0.74 y 0.79 min; promedio 1.1 min, 96 % menos que 30 min. Todas aprobadas, con comentarios.
   - Estabilidad del LLM: un 30-nov escaló por error "Prioriza los faltantes por costo..."; se aclaró en el prompt que priorizar por costo es un cálculo. Batería repetida 5 veces: 65/65.
+- **Notebook `notebooks/1.0-mo-construccion-agentes.ipynb` (30-nov).** Explica cómo se construyó cada agente, con sus prompts, alcances y parámetros leídos del código, una demostración sin LLM y la tabla de 11 correcciones. Para regenerarlo: `jupyter nbconvert --to notebook --execute --inplace`.
 - **F7 ⬜.** Documento final con las 6 secciones y la tabla requerimiento → evidencia.
 - **F8 ⬜.** Video y presentación, con el guion repartido 20/20/40/20.
 
