@@ -1,0 +1,32 @@
+[build-system]
+requires = ["flit_core >=3.2,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "faltantes"
+version = "0.0.1"
+description = "Sistema multiagente (LangGraph + Streamlit) para identificar faltantes de stock y riesgo de retraso de proveedores."
+authors = [
+  { name = "Juan Alfredo Cat\u00fa Mux, Mario Roberto Ochoa, Marco Antonio Garc\u00eda" },
+]
+
+readme = "README.md"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    
+]
+requires-python = ">=3.11"
+
+
+[tool.ruff]
+line-length = 99
+src = ["faltantes"]
+include = ["pyproject.toml", "faltantes/**/*.py"]
+
+[tool.ruff.lint]
+extend-select = ["I"]  # Add import sorting
+
+[tool.ruff.lint.isort]
+known-first-party = ["faltantes"]
+force-sort-within-sections = true
+

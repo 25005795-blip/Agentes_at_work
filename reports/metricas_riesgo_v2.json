@@ -1,0 +1,32 @@
+{
+  "inicio_validacion": "2018-05-02 21:50:39",
+  "n_train": 82808,
+  "n_test": 20702,
+  "tasa_retraso_test": 0.0749,
+  "modelo": {
+    "roc_auc": 0.7231,
+    "pr_auc": 0.1909,
+    "brier": 0.0661
+  },
+  "linea_base_tasa_vendedor": {
+    "roc_auc": 0.7052,
+    "pr_auc": 0.174,
+    "brier": 0.0672
+  },
+  "fecha_corte": "2018-07-30",
+  "prueba_fuera_de_muestra": {
+    "periodo": "2018-07-30 a 2018-08-26",
+    "n": 7737,
+    "tasa_retraso": 0.0912,
+    "modelo": {
+      "roc_auc": 0.6963,
+      "pr_auc": 0.1878,
+      "brier": 0.081
+    },
+    "linea_base_tasa_vendedor": {
+      "roc_auc": 0.6594,
+      "pr_auc": 0.1945,
+      "brier": 0.0803
+    }
+  }
+}

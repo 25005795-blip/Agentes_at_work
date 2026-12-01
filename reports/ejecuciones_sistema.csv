@@ -1,0 +1,4 @@
+timestamp,ejecucion_id,archivo,fecha_bajada,n_faltantes,segundos_sistema,minutos_total,decision,comentario
+2026-11-29T21:50:51,7961baa67968,bajada_prueba_02.xlsx,2018-08-06,9,7.1,0.35,aprobado,
+2026-11-29T21:51:32,59f1b4c45a83,bajada_prueba_01.xlsx,2018-07-30,13,7.0,0.19,aprobado,
+2026-11-29T21:51:52,12871ef40ae1,bajada_prueba_03.xlsx,2018-08-13,8,3.8,0.13,aprobado,

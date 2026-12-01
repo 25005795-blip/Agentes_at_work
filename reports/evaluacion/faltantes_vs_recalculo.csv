@@ -1,0 +1,9 @@
+bajada,fecha_bajada,materiales,faltantes_sistema,faltantes_recalculo,solo_sistema,solo_recalculo,diferencia_cantidades,coincide,informe_verificado
+bajada_semana_01,2026-11-02,200,12,12,0,0,0,True,True
+bajada_semana_02,2026-11-09,200,24,24,0,0,0,True,True
+bajada_semana_03,2026-11-16,200,28,28,0,0,0,True,True
+bajada_semana_04,2026-11-23,200,29,29,0,0,0,True,True
+bajada_prueba_01,2018-07-30,200,13,13,0,0,0,True,True
+bajada_prueba_02,2018-08-06,200,9,9,0,0,0,True,True
+bajada_prueba_03,2018-08-13,200,8,8,0,0,0,True,True
+bajada_prueba_04,2018-08-20,200,8,8,0,0,0,True,True

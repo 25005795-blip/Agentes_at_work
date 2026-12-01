@@ -1,0 +1,5 @@
+caso,estado,detenido_antes_de_faltantes,problemas_reportados
+duplicados,falta_info,True,La bajada tiene problemas: | 2 materiales duplicados
+fecha_invalida,falta_info,True,La bajada tiene problemas: | 'fecha_bajada' tiene 1 fechas inválidas
+nulos_stock,falta_info,True,La bajada tiene problemas: | Valores nulos por columna: {'stock_actual': 3}
+sin_punto_reorden,falta_info,True,La bajada tiene problemas: | Faltan columnas: ['punto_reorden']

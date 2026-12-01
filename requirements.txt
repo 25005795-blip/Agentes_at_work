@@ -1,0 +1,33 @@
+# --- Base (cookiecutter-data-science) ---
+ipython
+jupyterlab
+loguru
+matplotlib
+notebook
+numpy
+pandas
+pip
+pytest
+python-dotenv
+ruff
+scikit-learn
+tqdm
+typer
+
+# --- Datos / Excel ---
+openpyxl
+kagglehub
+
+# --- Modelo de riesgo de retraso ---
+xgboost
+# shap: no se requiere; SHAP se calcula con TreeSHAP nativo de XGBoost (pred_contribs)
+joblib
+
+# --- Agentes ---
+langgraph
+openai                # cliente para OpenRouter (API compatible con OpenAI)
+
+# --- Interfaz ---
+streamlit
+
+-e .

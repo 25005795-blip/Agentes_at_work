@@ -1,0 +1,16 @@
+{
+  "fecha_corte": "2018-05-24 22:21:17",
+  "n_train": 89104,
+  "n_test": 22276,
+  "tasa_retraso_test": 0.0826,
+  "modelo": {
+    "roc_auc": 0.7166,
+    "pr_auc": 0.1895,
+    "brier": 0.0741
+  },
+  "linea_base_tasa_vendedor": {
+    "roc_auc": 0.6791,
+    "pr_auc": 0.1723,
+    "brier": 0.0738
+  }
+}
