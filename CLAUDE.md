@@ -21,6 +21,8 @@ Un sistema multiagente detecta faltantes de stock en la "bajada" semanal de inve
 
 La línea base ya está medida y no se vuelve a medir: 30–60 min por ejecución, hasta 7 días de retraso en la detección y un costo de 1 UC por día de retraso. La meta es 10 min o menos.
 
+Repositorio: https://github.com/25005795-blip/Agentes_at_work (público, rama `main`). No se suben `.env`, la bitácora, los datos crudos de Olist ni el modelo v1.
+
 ## Estado (al 2026-11-29)
 
 El detalle está en [docs/MAPA_DE_RUTA.md](docs/MAPA_DE_RUTA.md).
